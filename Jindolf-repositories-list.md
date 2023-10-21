@@ -38,7 +38,7 @@ JindolfやJinArchiverのソースツリーにコピーして用いる。
 人狼BBSのプレイデータをXML形式でダウンロードするためのアプリ。
 
 
-## [JioCema](https://bitbucket.org/olyutorskii/jiocema/)
+## [JioCema](https://bitbucket.org/olyutorskii/jiocema/) ※bitbucket
 バイト列から文字列及びエンコーディング異常系を取得するためのライブラリ。
 
 JinParserが依存する。
