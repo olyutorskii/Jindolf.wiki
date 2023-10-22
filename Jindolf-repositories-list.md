@@ -39,7 +39,7 @@ JindolfやJinArchiverのソースツリーにコピーして用いる。
 
 
 ## [JioCema](https://bitbucket.org/olyutorskii/jiocema/) ※bitbucket
-バイト列から文字列及びエンコーディング異常系を取得するためのライブラリ。
+バイト列から文字列及びエンコーディング異常を検出するためのライブラリ。
 
 JinParserが依存する。
 
